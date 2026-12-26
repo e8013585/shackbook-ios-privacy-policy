@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shackbook for iPhone and iPad – Support</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1424; --muted: #63556e; --bg: #f8f3fb; --accent: #7a2fa0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #efe6f5; --muted: #c3b4cf; --bg: #150e1a; --accent: #d9a6f5; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; overflow-wrap: break-word; }
+  h1 { color: var(--accent); margin-bottom: 4px; line-height: 1.25; }
+  h2 { margin-top: 32px; font-size: 1.15rem; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  li { margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Shackbook support</h1>
+<p class="muted">Shackbook: Ham Radio Log, for iPhone and iPad · Developer: Hasan Bayramoglu</p>
+
+<p>Shackbook keeps your log on your device. It has no account and no server.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:hasan.bayramoglu.developer@gmail.com">hasan.bayramoglu.developer@gmail.com</a>. Please say which device and iOS version you use.</p>
+
+<h2>Logging contacts</h2>
+<ul>
+  <li><strong>Adding one.</strong> Tap + in Log. Only the callsign is needed. A new contact starts with the band and mode of the last one you added.</li>
+  <li><strong>UTC or local time.</strong> The switch above the time only changes the clock you read. The other clock is shown below it. The contact itself is always saved as one moment, so daylight saving time never moves it.</li>
+  <li><strong>How times are shown.</strong> Choose UTC or local time in Settings › Show Times In.</li>
+  <li><strong>My mode isn't in the list.</strong> Choose Other at the end of the list and type it.</li>
+  <li><strong>The frequency doesn't change the band.</strong> You choose the band yourself.</li>
+  <li><strong>Changing or deleting.</strong> Tap a contact to change it. Swipe it to the left to delete it.</li>
+</ul>
+
+<h2>Stations</h2>
+<ul>
+  <li>Add your own callsign in Settings › Stations. New contacts use the active station.</li>
+  <li>Each contact keeps its own copy of the callsign and operator. Changing or deleting a station later doesn't change contacts you have already logged.</li>
+</ul>
+
+<h2>Import and export (ADIF)</h2>
+<ul>
+  <li><strong>Exporting</strong> is free. In Log, tap the button with the arrow, then Export ADIF, and choose where to save the .adi file. It holds the whole log, in UTC. FT4 and PSK31 are written the way ADIF defines them: mode MFSK with submode FT4, and mode PSK with submode PSK31. A contact with the band Other is written without a band.</li>
+  <li><strong>Importing</strong> needs Shackbook Pro. Files can be up to 10 MB, which is usually tens of thousands of contacts. Split larger ones.</li>
+  <li><strong>What is read:</strong> CALL, QSO_DATE, TIME_ON, BAND, FREQ, MODE, SUBMODE, RST_SENT, RST_RCVD, STATION_CALLSIGN, OPERATOR and NOTES, or COMMENT when there are no notes. Other fields are ignored, so keep the original file.</li>
+  <li><strong>“Already in the log”</strong> means that callsign, time, band and mode are the same.</li>
+  <li><strong>“Skipped”</strong> means that a record has no usable callsign, date or time, or is damaged. The other contacts are still imported.</li>
+  <li><strong>“Added as Other”</strong> means that the file had no band or mode, or a band Shackbook doesn't list, such as 630m.</li>
+</ul>
+
+<h2>Stats and award targets</h2>
+<ul>
+  <li><strong>Different callsigns</strong> are counted as you wrote them, so Q1ABC and Q1ABC/P are two.</li>
+  <li><strong>Award targets</strong> are part of Shackbook Pro. You choose the name, the goal, and which band and mode count. Shackbook doesn't know the rules of any award and doesn't check your contacts with anyone.</li>
+</ul>
+
+<h2>Your data</h2>
+<ul>
+  <li><strong>Moving to a new device.</strong> Shackbook doesn't sync. Your log moves with a device backup or a direct transfer from your old iPhone or iPad.</li>
+  <li><strong>Deleting the app deletes your log.</strong> We have no copy and can't restore it. Export it now and then to have a copy of your contacts. Station profiles and award targets aren't part of that file.</li>
+</ul>
+
+<h2>Shackbook Pro</h2>
+<ul>
+  <li>Shackbook Pro is a monthly or yearly subscription. It adds ADIF import, award targets and unlimited station profiles, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
+  <li><strong>New device or reinstalled?</strong> In Shackbook, open Settings › See Plans and tap Restore Purchases.</li>
+  <li>Cancel or change your plan in the iOS Settings app under your Apple Account › Subscriptions. To avoid being charged after a free trial, cancel at least 24 hours before it ends. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2>A record book</h2>
+<p>Shackbook is a personal record book. It does not verify contacts or award rules, and it gives no radio-operation or RF-safety advice. Your license and local operating rules are your responsibility. ADIF is an open data format; this app is not affiliated with any award or standards body.</p>
+
+<h2>Privacy and terms</h2>
+<p>See the <a href="./">Shackbook privacy policy</a> and the <a href="https://e8013585.github.io/shackbook-ios-terms/">terms of use</a>.</p>
+</main>
+</body>
+</html>

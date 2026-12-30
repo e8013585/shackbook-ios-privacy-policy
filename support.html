@@ -30,12 +30,33 @@
 
 <h2>Logging contacts</h2>
 <ul>
-  <li><strong>Adding one.</strong> Tap + in Log. Only the callsign is needed. A new contact starts with the band and mode of the last one you added.</li>
-  <li><strong>UTC or local time.</strong> The switch above the time only changes the clock you read. The other clock is shown below it. The contact itself is always saved as one moment, so daylight saving time never moves it.</li>
+  <li><strong>Adding one.</strong> Tap the empty card or Log Contact, type the callsign and press Return. Only the callsign is needed. Band and mode stay as they were in the last contact.</li>
+  <li><strong>Many in a row.</strong> The keyboard stays open, so you can type the next callsign right away. The row of digits above the letters saves you from switching keyboards.</li>
+  <li><strong>The knob</strong> changes the frequency. Turn slowly for small steps and fast for large ones. At the end of a band, keep turning to go to the next one. A contact gets a frequency only if you turned the knob or typed one: tap the band or the number on the display to type it, or to remove it.</li>
+  <li><strong>The peaks on the display</strong> are your own earlier contacts on that band. Shackbook can't hear your radio.</li>
+  <li><strong>Older contacts.</strong> Tap the time on the display and choose when it was. That time stays for the next contacts too, until you tap Now.</li>
+  <li><strong>Signal reports, station and notes.</strong> The reports are above the keyboard. For everything else, tap More and then All Fields.</li>
+  <li><strong>UTC or local time.</strong> The switch in the form only changes the clock you read. The other clock is shown below it. The contact itself is always saved as one moment, so daylight saving time never moves it.</li>
   <li><strong>How times are shown.</strong> Choose UTC or local time in Settings › Show Times In.</li>
-  <li><strong>My mode isn't in the list.</strong> Choose Other at the end of the list and type it.</li>
-  <li><strong>The frequency doesn't change the band.</strong> You choose the band yourself.</li>
-  <li><strong>Changing or deleting.</strong> Tap a contact to change it. Swipe it to the left to delete it.</li>
+  <li><strong>My mode isn't on a key.</strong> Tap More and choose it, or choose Other and type it. It then gets a key of its own.</li>
+  <li><strong>Frequency and band.</strong> On the main screen, a frequency you type also chooses its band. In the form you choose both yourself. Where a band begins and ends follows the ADIF standard and doesn't say where you may transmit.</li>
+  <li><strong>Changing or deleting.</strong> Tap a card on the wall or a contact in All Contacts, then Edit Contact or the bin. In the list you can also swipe a contact to the left to delete it.</li>
+</ul>
+
+<h2>The clock</h2>
+<ul>
+  <li><strong>What it shows.</strong> A day of 24 hours in UTC, with noon at the top. Each band has a ring, and each light stands for your contacts in one quarter of an hour. It describes your log and doesn't forecast radio conditions.</li>
+  <li><strong>Seeing it.</strong> Open Settings › Main Screen › Clock. Anyone can look at it. Using it as the main screen, choosing bands and periods, and logging from it are part of Shackbook Pro.</li>
+  <li><strong>The lighter half</strong> is 6:00 to 18:00 in your time zone. It isn't sunrise and sunset, because Shackbook doesn't know where you are.</li>
+  <li><strong>Older contacts.</strong> Drag the end of the hand to a time in the last 24 hours, or tap the time for any other day.</li>
+</ul>
+
+<h2>Cards</h2>
+<ul>
+  <li><strong>The card from your wall</strong> can be sent as a picture for free: tap a contact, then Send Card.</li>
+  <li><strong>Your own QSL card.</strong> Tap a contact, then Your QSL Card, and choose layout, color and greeting. Sending and printing it are part of Shackbook Pro.</li>
+  <li><strong>Printing many.</strong> In All Contacts, search or filter, then tap the button with the arrow and Print Cards. Up to 100 contacts are printed at once. Cards are 5.5 × 3.5 inches (14 × 8.9 cm): four on a sheet of A4, two on US Letter. Print at 100 percent, without fitting to the page.</li>
+  <li><strong>What is on it.</strong> Date and time in UTC, and the report you sent. The callsign is the one the contact was logged with. The location comes from the station with that callsign.</li>
 </ul>
 
 <h2>Stations</h2>
@@ -46,7 +67,7 @@
 
 <h2>Import and export (ADIF)</h2>
 <ul>
-  <li><strong>Exporting</strong> is free. In Log, tap the button with the arrow, then Export ADIF, and choose where to save the .adi file. It holds the whole log, in UTC. FT4 and PSK31 are written the way ADIF defines them: mode MFSK with submode FT4, and mode PSK with submode PSK31. A contact with the band Other is written without a band.</li>
+  <li><strong>Exporting</strong> is free. In All Contacts, tap the button with the arrow, then Export ADIF, and choose where to save the .adi file. It holds the whole log, in UTC. FT4 and PSK31 are written the way ADIF defines them: mode MFSK with submode FT4, and mode PSK with submode PSK31. A contact with the band Other is written without a band.</li>
   <li><strong>Importing</strong> needs Shackbook Pro. Files can be up to 10 MB, which is usually tens of thousands of contacts. Split larger ones.</li>
   <li><strong>What is read:</strong> CALL, QSO_DATE, TIME_ON, BAND, FREQ, MODE, SUBMODE, RST_SENT, RST_RCVD, STATION_CALLSIGN, OPERATOR and NOTES, or COMMENT when there are no notes. Other fields are ignored, so keep the original file.</li>
   <li><strong>“Already in the log”</strong> means that callsign, time, band and mode are the same.</li>
@@ -54,7 +75,7 @@
   <li><strong>“Added as Other”</strong> means that the file had no band or mode, or a band Shackbook doesn't list, such as 630m.</li>
 </ul>
 
-<h2>Stats and award targets</h2>
+<h2>Totals and award targets</h2>
 <ul>
   <li><strong>Different callsigns</strong> are counted as you wrote them, so Q1ABC and Q1ABC/P are two.</li>
   <li><strong>Award targets</strong> are part of Shackbook Pro. You choose the name, the goal, and which band and mode count. Shackbook doesn't know the rules of any award and doesn't check your contacts with anyone.</li>
@@ -63,14 +84,21 @@
 <h2>Your data</h2>
 <ul>
   <li><strong>Moving to a new device.</strong> Shackbook doesn't sync. Your log moves with a device backup or a direct transfer from your old iPhone or iPad.</li>
-  <li><strong>Deleting the app deletes your log.</strong> We have no copy and can't restore it. Export it now and then to have a copy of your contacts. Station profiles and award targets aren't part of that file.</li>
+  <li><strong>Deleting the app deletes your log.</strong> We have no copy and can't restore it. Export it now and then to have a copy of your contacts. Station profiles, award targets and the look of your card aren't part of that file.</li>
 </ul>
 
 <h2>Shackbook Pro</h2>
 <ul>
-  <li>Shackbook Pro is a monthly or yearly subscription. It adds ADIF import, award targets and unlimited station profiles, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
+  <li>Shackbook Pro is a monthly or yearly subscription. It adds the clock as main screen, your own cards to send and print, ADIF import, award targets and unlimited station profiles, and removes ads. The yearly plan starts with a 7-day free trial for new subscribers.</li>
   <li><strong>New device or reinstalled?</strong> In Shackbook, open Settings › See Plans and tap Restore Purchases.</li>
   <li>Cancel or change your plan in the iOS Settings app under your Apple Account › Subscriptions. To avoid being charged after a free trial, cancel at least 24 hours before it ends. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2 id="report-an-ad">Report an ad</h2>
+<p>The free version of Shackbook shows ads from Google. If an ad is inappropriate, offensive or not suitable for children:</p>
+<ul>
+  <li>Tap the small ⓘ or ✕ in the corner of the ad and choose to report it. This tells Google which ad it was.</li>
+  <li>If you can't, email us with a screenshot of the ad, the date and your country, and we will block it. The address is at the top of this page.</li>
 </ul>
 
 <h2>A record book</h2>
